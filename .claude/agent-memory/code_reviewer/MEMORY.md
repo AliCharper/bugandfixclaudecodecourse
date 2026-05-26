@@ -1,0 +1,1 @@
+- [Skill Script Patterns](skill_script_patterns.md) — common bugs in runner scripts (module side effects, validation mismatches, relative paths, partial failure masking)

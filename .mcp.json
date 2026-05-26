@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "whois": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@bharathvaj/whois-mcp@latest"]
+    }
+  }
+}

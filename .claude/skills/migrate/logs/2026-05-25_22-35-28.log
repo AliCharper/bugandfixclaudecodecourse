@@ -1,0 +1,13 @@
+2026-05-25 22:35:28,200 [INFO] ==================================================
+2026-05-25 22:35:28,200 [INFO] Starting migration
+2026-05-25 22:35:28,201 [INFO] Source folder: .claude/skills/fetchapi/data\2026-05-25_18-27-24
+2026-05-25 22:35:28,201 [INFO] Output folder created: .claude/skills/migrate/data\2026-05-25_22-35-28
+2026-05-25 22:35:28,204 [INFO] Copied: dim_customer.csv
+2026-05-25 22:35:28,223 [INFO] Copied: dim_date.csv
+2026-05-25 22:35:28,225 [INFO] Copied: dim_product.csv
+2026-05-25 22:35:28,228 [INFO] Copied: dim_store.csv
+2026-05-25 22:35:28,240 [INFO] Copied: fact_returns.csv
+2026-05-25 22:35:28,301 [INFO] Copied: fact_sales.csv
+2026-05-25 22:35:28,301 [INFO] Migration complete! Files saved to: .claude/skills/migrate/data\2026-05-25_22-35-28
+2026-05-25 22:35:28,301 [INFO] Log saved to: .claude/skills/migrate/logs\2026-05-25_22-35-28.log
+2026-05-25 22:35:28,301 [INFO] ==================================================

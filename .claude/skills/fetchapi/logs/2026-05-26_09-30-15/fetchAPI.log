@@ -1,0 +1,20 @@
+2026-05-26 09:30:15 - __main__ - INFO - ================================================================================
+2026-05-26 09:30:15 - __main__ - INFO - Starting CSV fetch operation
+2026-05-26 09:30:15 - __main__ - INFO - ================================================================================
+2026-05-26 09:30:15 - __main__ - INFO - Destination directory: D:\bugandfixclaudecodecourse\.claude\skills\fetchapi\data\2026-05-26_09-30-15
+2026-05-26 09:30:15 - __main__ - INFO - URLs to fetch: 6
+2026-05-26 09:30:15 - __main__ - INFO - Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv
+2026-05-26 09:30:15 - __main__ - INFO - Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv
+2026-05-26 09:30:15 - __main__ - INFO - Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv
+2026-05-26 09:30:15 - __main__ - INFO - Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv
+2026-05-26 09:30:15 - __main__ - INFO - Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv
+2026-05-26 09:30:15 - __main__ - INFO - Fetching: https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv
+2026-05-26 09:30:15 - __main__ - INFO - Successfully saved: dim_customer.csv (3695 bytes)
+2026-05-26 09:30:15 - __main__ - INFO - Successfully saved: dim_product.csv (648 bytes)
+2026-05-26 09:30:15 - __main__ - INFO - Successfully saved: fact_returns.csv (6612 bytes)
+2026-05-26 09:30:15 - __main__ - INFO - Successfully saved: dim_date.csv (6708 bytes)
+2026-05-26 09:30:15 - __main__ - INFO - Successfully saved: dim_store.csv (441 bytes)
+2026-05-26 09:30:15 - __main__ - INFO - Successfully saved: fact_sales.csv (335457 bytes)
+2026-05-26 09:30:15 - __main__ - INFO - ================================================================================
+2026-05-26 09:30:15 - __main__ - INFO - Fetch operation completed: 6 successful, 0 failed
+2026-05-26 09:30:15 - __main__ - INFO - ================================================================================

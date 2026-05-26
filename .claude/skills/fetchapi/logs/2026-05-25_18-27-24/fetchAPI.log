@@ -1,0 +1,24 @@
+2026-05-25 18:27:24,126 [INFO] Run started at 2026-05-25_18-27-24
+2026-05-25 18:27:24,126 [INFO] Data dir: D:\bugandfixclaudecodecourse\.claude\skills\fetchapi\data\2026-05-25_18-27-24
+2026-05-25 18:27:24,126 [INFO] Log dir:  D:\bugandfixclaudecodecourse\.claude\skills\fetchapi\logs\2026-05-25_18-27-24
+2026-05-25 18:27:24,126 [INFO] Total URLs: 6
+2026-05-25 18:27:24,454 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv
+2026-05-25 18:27:24,468 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv
+2026-05-25 18:27:24,476 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv
+2026-05-25 18:27:24,515 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv
+2026-05-25 18:27:24,516 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv
+2026-05-25 18:27:24,516 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv
+2026-05-25 18:27:24,899 [INFO] SUCCESS https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv -> dim_customer.csv (3695 bytes, status 200)
+2026-05-25 18:27:24,909 [INFO] SUCCESS https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv -> dim_store.csv (441 bytes, status 200)
+2026-05-25 18:27:24,914 [INFO] SUCCESS https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv -> fact_returns.csv (6612 bytes, status 200)
+2026-05-25 18:27:24,924 [INFO] SUCCESS https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv -> dim_date.csv (6708 bytes, status 200)
+2026-05-25 18:27:24,928 [INFO] SUCCESS https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv -> dim_product.csv (648 bytes, status 200)
+2026-05-25 18:27:24,968 [INFO] SUCCESS https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv -> fact_sales.csv (335457 bytes, status 200)
+2026-05-25 18:27:24,970 [INFO] Summary: 6 succeeded, 0 failed
+2026-05-25 18:27:24,970 [INFO]   OK   https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv -> saved dim_customer.csv
+2026-05-25 18:27:24,970 [INFO]   OK   https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv -> saved dim_store.csv
+2026-05-25 18:27:24,970 [INFO]   OK   https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv -> saved dim_date.csv
+2026-05-25 18:27:24,970 [INFO]   OK   https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv -> saved dim_product.csv
+2026-05-25 18:27:24,970 [INFO]   OK   https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv -> saved fact_sales.csv
+2026-05-25 18:27:24,970 [INFO]   OK   https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv -> saved fact_returns.csv
+2026-05-25 18:27:24,970 [INFO] Run finished.
